@@ -1,0 +1,9 @@
+aiogram==3.30.0
+fastapi==0.139.2
+uvicorn[standard]==0.32.1
+SQLAlchemy==2.0.51
+asyncpg==0.30.0
+alembic==1.18.5
+python-dotenv==1.0.1
+pydantic==2.13.4
+python-multipart==0.0.19
